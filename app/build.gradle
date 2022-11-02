@@ -96,3 +96,7 @@ dependencies {
     /* Managing Permissions  */
     implementation 'com.karumi:dexter:6.2.3'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
